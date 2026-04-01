@@ -73,10 +73,7 @@ async function runHibernationCheck() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  updatePopup();
-  
-  // This replaces all the manual ad logic with your new smart function
-  loadAd(); 
+  updatePopup(); 
 
   // Primary Button Listener
   const hibernateBtn = document.getElementById('hibernateInactive');
